@@ -1,1 +1,1 @@
-git commands
+basics commands of git ,linux and github
